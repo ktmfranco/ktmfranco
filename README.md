@@ -15,6 +15,8 @@
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/andresfrancocardenas/](https://www.linkedin.com/in/andresfrancocardenas/)
 
+- Some projects carried out in the data science master's degree: [📊](https://github.com/ktmfranco/projects_master_ds/tree/main)
+
 <p align="left">
 </p>
 
